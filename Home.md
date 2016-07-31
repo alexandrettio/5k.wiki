@@ -1,5 +1,13 @@
-Welcome to the 5k wiki!
+
 # Словарь терминов
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| Участник      | right-aligned | $1600 |
+| Задача        | centered      |   $12 |
+| Тег           | are neat      |    $1 |
+| Тег           | are neat      |    $1 |
+| Тег           | are neat      |    $1 |
+
 * Участник
 * Задача
 * Тег
